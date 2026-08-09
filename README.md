@@ -1,3 +1,2 @@
 # PackageManager
 
-Created with ZiptoGit.
